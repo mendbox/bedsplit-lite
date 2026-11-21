@@ -8,6 +8,8 @@ Website: https://mendboxstudio.com/addons/bedsplit · Full manual: https://mendb
 
 **Full version — dowels and sockets or dovetail keys in every joint, mesh repair for broken scans and AI meshes, Find Cuts, movable cut planes with live preview, plus everything in Lite → [Gumroad](https://mendbox.gumroad.com/l/bedsplit) | [Superhive](https://superhivemarket.com/products/bedsplit)**
 
+Also on Blendkit (installs from inside Blender): [Lite](https://www.blendkit.com/asset-gallery-detail/f8884d05-666d-4502-b085-acc2b9ea39f3/) | [full version](https://www.blendkit.com/asset-gallery-detail/60dc0b7c-0501-4d8b-8507-25b5c081640e/)
+
 BedSplit Lite is a free, open-source Blender add-on that splits a model for 3D printing so that every part fits your printer bed. Pick your printer (Bambu Lab, Prusa, Creality, Anycubic, Elegoo, Sovol, Voron) or type a bed size, press **Split to Bed**, get flat-cut, closed parts laid out next to the model, and export one STL per part. For Blender 4.2 LTS, 4.5 LTS and 5.x.
 
 [Download the latest release](https://github.com/mendbox/bedsplit-lite/releases/latest) · [Trailer of the full version on YouTube](https://youtu.be/-EbloCRxfUs)
