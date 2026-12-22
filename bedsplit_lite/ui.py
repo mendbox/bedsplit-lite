@@ -5,6 +5,7 @@ import os
 import textwrap
 import tomllib
 from bpy.types import Panel
+from . import feedback
 from . import ops
 
 
@@ -42,6 +43,7 @@ class BEDSPLITLITE_PT_panel(Panel):
     def poll(cls, context):
         return context.mode == "OBJECT"
 
+    @feedback.below
     def draw(self, context):
         p = context.scene.bedsplit_lite
         ob = ops.target(context)
