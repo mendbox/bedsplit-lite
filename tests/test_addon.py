@@ -100,7 +100,7 @@ check("no preview / cut operators", not any(hasattr(bpy.types, "BEDSPLITLITE_OT_
 check("no dowel / repair code in core", not any(hasattr(core, n) for n in ("dowel_spots", "cut_sockets", "dowel_mesh", "repair", "voxel_remesh", "light_repair")))
 check("full version link is a Gumroad URL", bl.ops.FULL_URL.startswith("https://mendbox.gumroad.com/"))
 man = open(os.path.join(ROOT, "bedsplit_lite", "blender_manifest.toml")).read()
-check("manifest: id, version, licence", all(s in man for s in ('id = "bedsplit_lite"', 'version = "1.0.4"', "GPL-3.0-or-later")))
+check("manifest: id, version, licence", all(s in man for s in ('id = "bedsplit_lite"', 'version = "1.0.5"', "GPL-3.0-or-later")))
 
 # ---------------------------------------------------------------- B: cube in metres, automatic
 cube = add_cube(0.3)

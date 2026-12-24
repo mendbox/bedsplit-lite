@@ -5,7 +5,7 @@ import os
 import textwrap
 import tomllib
 from bpy.types import Panel
-from . import feedback
+from . import feedback, upsell
 from . import ops
 
 
@@ -73,9 +73,9 @@ class BEDSPLITLITE_PT_panel(Panel):
         row.scale_y = 1.6
         row.operator("bedsplit_lite.split", icon="MOD_EXPLODE")
 
-        box = layout.box()
-        wrapped(box, context, "Full version adds dowels and sockets, mesh repair, and cuts you can move.", "INFO")
-        box.operator("wm.url_open", text="Get the full version", icon="URL").url = ops.FULL_URL
+        upsell.draw_locked(layout, "Joints and Cuts", "MOD_BOOLEAN",
+                           ("Dowels and Sockets", "Dovetail Keys", "Move the Cuts", "Mesh Repair"))
+        upsell.draw_full(layout)
 
 
 class BEDSPLITLITE_PT_result(Panel):
@@ -114,3 +114,5 @@ class BEDSPLITLITE_PT_result(Panel):
 
 
 classes = (BEDSPLITLITE_PT_panel, BEDSPLITLITE_PT_result)
+classes = upsell.classes + classes
+
